@@ -1,0 +1,20 @@
+[INFO   ] Starting gmx_MMPBSA v1.6.2
+[DEBUG  ] WDIR          : /home/wk/Subject/L+D-CD/s-naproxen-2/MMPBSA
+[DEBUG  ] AMBERHOME     : /opt/miniconda3/envs/gmxMMPBSA
+[DEBUG  ] PYTHON EXE    : /opt/miniconda3/envs/gmxMMPBSA/bin/python
+[DEBUG  ] PYTHON VERSION: 3.9.15 | packaged by conda-forge | (main, Nov 22 2022, 08:45:29) [GCC 10.4.0]
+[DEBUG  ] MPI           : /opt/miniconda3/envs/gmxMMPBSA/bin/mpirun
+[DEBUG  ] ParmEd        : 3.4.3+11.g41cc9ab
+[DEBUG  ] OS PLATFORM   : Linux-4.18.0-348.el8.x86_64-x86_64-with-glibc2.28
+[DEBUG  ] OS SYSTEM     : Linux
+[DEBUG  ] OS VERSION    : #1 SMP Tue Oct 19 15:14:17 UTC 2021
+[DEBUG  ] OS PROCESSOR  : x86_64
+
+[INFO   ] Command-line
+  mpirun -np 10 gmx_MMPBSA -O -i mmpbsa.in -cs prod.tpr -ct trj50.xtc -ci index.ndx -cg 3 2 -cp topol.top -o mmpbsa.dat -eo mmpbsa.csv -do decomp.dat -deo decomp.csv
+
+[ERROR  ] MMPBSA_Error 
+
+trj50.xtc do not exist or is inaccessible
+
+Check the gmx_MMPBSA.log file to report the problem.

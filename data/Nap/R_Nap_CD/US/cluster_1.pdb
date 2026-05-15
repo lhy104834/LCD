@@ -1,0 +1,361 @@
+TITLE      frame t= 175112.000
+REMARK   1 File created by GaussView 6.0.16
+HETATM    1  C1  NAP A   1       1.385  -1.751   3.883                       C
+HETATM    2  C2  NAP A   1       1.358  -1.839   2.470                       C
+HETATM    3  C3  NAP A   1       0.704  -0.740   1.787                       C
+HETATM    4  C4  NAP A   1      -0.010   0.253   2.480                       C
+HETATM    5  C5  NAP A   1      -0.050   0.245   3.844                       C
+HETATM    6  C6  NAP A   1       0.639  -0.778   4.528                       C
+HETATM    7  H7  NAP A   1       1.509  -1.377  -0.125                       H
+HETATM    8  H8  NAP A   1       1.768  -2.616   4.423                       H
+HETATM    9  H9  NAP A   1       1.816  -2.706   2.012                       H
+HETATM   10  C10 NAP A   1       0.826  -0.694   0.381                       C
+HETATM   11  C11 NAP A   1      -0.703   1.205   1.796                       C
+HETATM   12  H12 NAP A   1      -0.582   0.955   4.473                       H
+HETATM   13  C13 NAP A   1      -0.679   1.236   0.429                       C
+HETATM   14  C14 NAP A   1       0.172   0.357  -0.275                       C
+HETATM   15  H15 NAP A   1      -1.323   1.947   2.296                       H
+HETATM   16  H16 NAP A   1      -1.417   1.887  -0.033                       H
+HETATM   17  O17 NAP A   1       0.583  -0.865   5.892                       O
+HETATM   18  C18 NAP A   1      -0.186   0.107   6.728                       C
+HETATM   19  H19 NAP A   1       0.262   1.065   6.429                       H
+HETATM   20  H20 NAP A   1      -1.263   0.031   6.546                       H
+HETATM   21  H21 NAP A   1      -0.015   0.037   7.805                       H
+HETATM   22  C22 NAP A   1       0.114   0.543  -1.779                       C
+HETATM   23  H23 NAP A   1      -0.329   1.491  -2.089                       H
+HETATM   24  C24 NAP A   1       1.490   0.434  -2.520                       C
+HETATM   25  H25 NAP A   1       2.273   1.125  -2.203                       H
+HETATM   26  H26 NAP A   1       2.019  -0.528  -2.487                       H
+HETATM   27  H27 NAP A   1       1.238   0.616  -3.575                       H
+HETATM   28  C28 NAP A   1      -0.855  -0.528  -2.302                       C
+HETATM   29  O29 NAP A   1      -2.036  -0.021  -2.842                       O
+HETATM   30  H30 NAP A   1      -2.181  -0.708  -3.519                       H
+HETATM   31  O31 NAP A   1      -0.442  -1.642  -2.515                       O
+TER      32      NAP A   1
+HETATM   33  O1  MOL B   2       2.056   4.658  -0.046                       O
+HETATM   34  O2  MOL B   2       0.910   6.245   0.942                       O
+HETATM   35  O3  MOL B   2       2.011   6.099  -2.563                       O
+HETATM   36  H4  MOL B   2       1.379   5.745  -3.204                       H
+HETATM   37  O5  MOL B   2      -0.965   5.892  -2.707                       O
+HETATM   38  H6  MOL B   2      -1.827   5.478  -2.530                       H
+HETATM   39  O7  MOL B   2      -1.658   7.074   2.276                       O
+HETATM   40  H8  MOL B   2      -1.032   7.732   1.935                       H
+HETATM   41  O9  MOL B   2      -2.275   4.707  -0.408                       O
+HETATM   42  O10 MOL B   2      -4.114   4.658   0.974                       O
+HETATM   43  O11 MOL B   2      -3.810   5.034  -2.805                       O
+HETATM   44  H12 MOL B   2      -4.481   4.930  -3.493                       H
+HETATM   45  O13 MOL B   2      -5.554   2.947  -2.580                       O
+HETATM   46  H14 MOL B   2      -5.938   2.063  -2.400                       H
+HETATM   47  O15 MOL B   2      -5.894   3.137   2.706                       O
+HETATM   48  H16 MOL B   2      -5.737   3.451   3.618                       H
+HETATM   49  O17 MOL B   2      -5.055   1.282  -0.187                       O
+HETATM   50  O18 MOL B   2      -5.502  -0.379   1.352                       O
+HETATM   51  O19 MOL B   2      -7.137   0.449  -1.857                       O
+HETATM   52  H20 MOL B   2      -7.273  -0.203  -2.569                       H
+HETATM   53  O21 MOL B   2      -6.001  -2.230  -2.319                       O
+HETATM   54  H22 MOL B   2      -5.213  -2.790  -2.494                       H
+HETATM   55  O23 MOL B   2      -4.367  -3.091   2.520                       O
+HETATM   56  H24 MOL B   2      -4.006  -3.662   1.815                       H
+HETATM   57  O25 MOL B   2      -3.840  -2.856  -0.726                       O
+HETATM   58  O26 MOL B   2      -2.989  -4.525   0.640                       O
+HETATM   59  O27 MOL B   2      -4.493  -4.675  -2.750                       O
+HETATM   60  H28 MOL B   2      -5.264  -5.237  -2.539                       H
+HETATM   61  O29 MOL B   2      -1.784  -5.546  -3.244                       O
+HETATM   62  H30 MOL B   2      -2.043  -5.062  -4.049                       H
+HETATM   63  O31 MOL B   2      -1.416  -6.241   1.777                       O
+HETATM   64  H32 MOL B   2      -2.342  -6.100   1.521                       H
+HETATM   65  O33 MOL B   2       0.168  -4.695  -1.248                       O
+HETATM   66  O34 MOL B   2       1.836  -6.176  -0.838                       O
+HETATM   67  O35 MOL B   2       0.989  -4.491  -3.944                       O
+HETATM   68  H36 MOL B   2       0.203  -4.665  -3.393                       H
+HETATM   69  O37 MOL B   2       3.766  -3.415  -3.231                       O
+HETATM   70  H38 MOL B   2       3.254  -2.778  -3.754                       H
+HETATM   71  O39 MOL B   2       2.658  -6.906   1.670                       O
+HETATM   72  H40 MOL B   2       2.185  -6.241   2.206                       H
+HETATM   73  O41 MOL B   2       4.179  -3.404  -0.297                       O
+HETATM   74  O42 MOL B   2       5.646  -2.487   1.186                       O
+HETATM   75  O43 MOL B   2       6.338  -3.133  -2.153                       O
+HETATM   76  H44 MOL B   2       5.440  -3.495  -2.187                       H
+HETATM   77  O45 MOL B   2       5.990  -0.040  -2.143                       O
+HETATM   78  H46 MOL B   2       5.295   0.639  -2.244                       H
+HETATM   79  O47 MOL B   2       5.096  -1.833   3.630                       O
+HETATM   80  H48 MOL B   2       5.223  -2.607   3.046                       H
+HETATM   81  O49 MOL B   2       4.648   0.929  -0.055                       O
+HETATM   82  O50 MOL B   2       4.521   2.512   1.598                       O
+HETATM   83  O51 MOL B   2       6.134   2.735  -1.726                       O
+HETATM   84  H52 MOL B   2       6.144   3.512  -2.309                       H
+HETATM   85  O53 MOL B   2       4.534   5.366  -1.355                       O
+HETATM   86  H54 MOL B   2       3.736   5.600  -1.873                       H
+HETATM   87  O55 MOL B   2       2.948   4.017   3.552                       O
+HETATM   88  H56 MOL B   2       2.397   3.981   4.355                       H
+HETATM   89  C57 MOL B   2       1.795   6.072  -0.132                       C
+HETATM   90  H58 MOL B   2       2.642   6.765  -0.015                       H
+HETATM   91  C59 MOL B   2       1.066   6.362  -1.524                       C
+HETATM   92  H60 MOL B   2       0.785   7.415  -1.641                       H
+HETATM   93  C61 MOL B   2      -0.214   5.519  -1.596                       C
+HETATM   94  H62 MOL B   2       0.028   4.455  -1.701                       H
+HETATM   95  C63 MOL B   2      -1.145   5.693  -0.271                       C
+HETATM   96  H64 MOL B   2      -1.486   6.727  -0.317                       H
+HETATM   97  C65 MOL B   2      -0.293   5.463   0.986                       C
+HETATM   98  H66 MOL B   2      -0.096   4.377   1.033                       H
+HETATM   99  C67 MOL B   2      -0.940   5.786   2.331                       C
+HETATM  100  H68 MOL B   2      -1.681   5.026   2.570                       H
+HETATM  101  H69 MOL B   2      -0.241   5.822   3.170                       H
+HETATM  102  C70 MOL B   2      -3.627   5.193  -0.284                       C
+HETATM  103  H71 MOL B   2      -3.562   6.288  -0.394                       H
+HETATM  104  C72 MOL B   2      -4.438   4.714  -1.541                       C
+HETATM  105  H73 MOL B   2      -5.422   5.193  -1.433                       H
+HETATM  106  C74 MOL B   2      -4.663   3.215  -1.472                       C
+HETATM  107  H75 MOL B   2      -3.725   2.685  -1.656                       H
+HETATM  108  C76 MOL B   2      -5.178   2.678  -0.113                       C
+HETATM  109  H77 MOL B   2      -6.222   2.934   0.085                       H
+HETATM  110  C78 MOL B   2      -4.160   3.200   0.943                       C
+HETATM  111  H79 MOL B   2      -3.163   2.777   0.808                       H
+HETATM  112  C80 MOL B   2      -4.535   2.883   2.398                       C
+HETATM  113  H81 MOL B   2      -4.291   1.866   2.731                       H
+HETATM  114  H82 MOL B   2      -3.915   3.563   2.994                       H
+HETATM  115  C83 MOL B   2      -6.081   0.545   0.403                       C
+HETATM  116  H84 MOL B   2      -6.856   1.159   0.854                       H
+HETATM  117  C85 MOL B   2      -6.575  -0.359  -0.763                       C
+HETATM  118  H86 MOL B   2      -7.310  -1.127  -0.491                       H
+HETATM  119  C87 MOL B   2      -5.450  -1.263  -1.372                       C
+HETATM  120  H88 MOL B   2      -4.647  -0.678  -1.828                       H
+HETATM  121  C89 MOL B   2      -4.823  -1.982  -0.198                       C
+HETATM  122  H90 MOL B   2      -5.612  -2.601   0.263                       H
+HETATM  123  C91 MOL B   2      -4.295  -1.118   0.954                       C
+HETATM  124  H92 MOL B   2      -3.437  -0.518   0.620                       H
+HETATM  125  C93 MOL B   2      -3.786  -1.816   2.253                       C
+HETATM  126  H94 MOL B   2      -2.696  -1.860   2.179                       H
+HETATM  127  H95 MOL B   2      -4.071  -1.181   3.103                       H
+HETATM  128  C96 MOL B   2      -3.881  -4.231  -0.435                       C
+HETATM  129  H97 MOL B   2      -4.941  -4.406  -0.248                       H
+HETATM  130  C98 MOL B   2      -3.541  -5.035  -1.694                       C
+HETATM  131  H99 MOL B   2      -3.656  -6.116  -1.558                       H
+HETATM  132 C100 MOL B   2      -2.105  -4.744  -2.125                       C
+HETATM  133 H101 MOL B   2      -1.938  -3.722  -2.464                       H
+HETATM  134 C102 MOL B   2      -1.189  -5.040  -0.948                       C
+HETATM  135 H103 MOL B   2      -1.297  -6.109  -0.712                       H
+HETATM  136 C104 MOL B   2      -1.568  -4.315   0.351                       C
+HETATM  137 H105 MOL B   2      -1.254  -3.272   0.167                       H
+HETATM  138 C106 MOL B   2      -0.874  -4.974   1.621                       C
+HETATM  139 H107 MOL B   2       0.201  -5.033   1.407                       H
+HETATM  140 H108 MOL B   2      -0.955  -4.327   2.498                       H
+HETATM  141 C109 MOL B   2       0.975  -5.655  -1.852                       C
+HETATM  142 H110 MOL B   2       0.464  -6.480  -2.362                       H
+HETATM  143 C111 MOL B   2       1.922  -4.968  -2.953                       C
+HETATM  144 H112 MOL B   2       2.520  -5.787  -3.362                       H
+HETATM  145 C113 MOL B   2       2.822  -3.901  -2.330                       C
+HETATM  146 H114 MOL B   2       2.198  -3.074  -1.974                       H
+HETATM  147 C115 MOL B   2       3.585  -4.473  -1.070                       C
+HETATM  148 H116 MOL B   2       4.313  -5.226  -1.402                       H
+HETATM  149 C117 MOL B   2       2.697  -5.330  -0.155                       C
+HETATM  150 H118 MOL B   2       1.998  -4.704   0.428                       H
+HETATM  151 C119 MOL B   2       3.497  -6.266   0.824                       C
+HETATM  152 H120 MOL B   2       4.068  -7.016   0.263                       H
+HETATM  153 H121 MOL B   2       4.252  -5.729   1.414                       H
+HETATM  154 C122 MOL B   2       5.605  -3.232  -0.005                       C
+HETATM  155 H123 MOL B   2       6.094  -4.200   0.159                       H
+HETATM  156 C124 MOL B   2       6.289  -2.360  -1.051                       C
+HETATM  157 H125 MOL B   2       7.289  -2.138  -0.660                       H
+HETATM  158 C126 MOL B   2       5.447  -1.009  -1.210                       C
+HETATM  159 H127 MOL B   2       4.389  -1.274  -1.314                       H
+HETATM  160 C128 MOL B   2       5.375  -0.308   0.165                       C
+HETATM  161 H129 MOL B   2       6.377   0.033   0.438                       H
+HETATM  162 C130 MOL B   2       4.848  -1.302   1.243                       C
+HETATM  163 H131 MOL B   2       3.784  -1.475   1.046                       H
+HETATM  164 C132 MOL B   2       4.975  -0.807   2.705                       C
+HETATM  165 H133 MOL B   2       5.902  -0.222   2.678                       H
+HETATM  166 H134 MOL B   2       4.086  -0.216   2.953                       H
+HETATM  167 C135 MOL B   2       5.304   2.076   0.476                       C
+HETATM  168 H136 MOL B   2       6.298   1.804   0.855                       H
+HETATM  169 C137 MOL B   2       5.543   3.263  -0.458                       C
+HETATM  170 H138 MOL B   2       6.269   3.855   0.113                       H
+HETATM  171 C139 MOL B   2       4.243   4.129  -0.729                       C
+HETATM  172 H140 MOL B   2       3.593   3.532  -1.377                       H
+HETATM  173 C141 MOL B   2       3.400   4.355   0.501                       C
+HETATM  174 H142 MOL B   2       3.857   5.107   1.151                       H
+HETATM  175 C143 MOL B   2       3.255   3.092   1.318                       C
+HETATM  176 H144 MOL B   2       2.782   2.315   0.692                       H
+HETATM  177 C145 MOL B   2       2.346   3.202   2.582                       C
+HETATM  178 H146 MOL B   2       1.434   3.605   2.148                       H
+HETATM  179 H147 MOL B   2       2.089   2.186   2.906                       H
+TER     179      MOL B   2
+END
+CONECT    1    2    6    8
+CONECT    2    1    3    9
+CONECT    3    2    4   10
+CONECT    4    3    5   11
+CONECT    5    4    6   12
+CONECT    6    1    5   17
+CONECT    7   10
+CONECT    8    1
+CONECT    9    2
+CONECT   10    3    7   14
+CONECT   11    4   13   15
+CONECT   12    5
+CONECT   13   11   14   16
+CONECT   14   10   13   22
+CONECT   15   11
+CONECT   16   13
+CONECT   17    6   18
+CONECT   18   17   19   20   21
+CONECT   19   18
+CONECT   20   18
+CONECT   21   18
+CONECT   22   14   23   24   28
+CONECT   23   22
+CONECT   24   22   27   25   26
+CONECT   25   24
+CONECT   26   24
+CONECT   27   24
+CONECT   28   22   29   31
+CONECT   29   28   30
+CONECT   30   29
+CONECT   31   28
+CONECT   33   89  173
+CONECT   34   97   89
+CONECT   35   36   91
+CONECT   36   35
+CONECT   37   38   93
+CONECT   38   37
+CONECT   39   40   99
+CONECT   40   39
+CONECT   41   95  102
+CONECT   42  102  110
+CONECT   43   44  104
+CONECT   44   43
+CONECT   45   46  106
+CONECT   46   45
+CONECT   47   48  112
+CONECT   48   47
+CONECT   49  115  108
+CONECT   50  115  123
+CONECT   51   52  117
+CONECT   52   51
+CONECT   53   54  119
+CONECT   54   53
+CONECT   55   56  125
+CONECT   56   55
+CONECT   57  121  128
+CONECT   58  128  136
+CONECT   59   60  130
+CONECT   60   59
+CONECT   61   62  132
+CONECT   62   61
+CONECT   63   64  138
+CONECT   64   63
+CONECT   65  141  134
+CONECT   66  141  149
+CONECT   67   68  143
+CONECT   68   67
+CONECT   69   70  145
+CONECT   70   69
+CONECT   71   72  151
+CONECT   72   71
+CONECT   73  147  154
+CONECT   74  154  162
+CONECT   75   76  156
+CONECT   76   75
+CONECT   77   78  158
+CONECT   78   77
+CONECT   79   80  164
+CONECT   80   79
+CONECT   81  160  167
+CONECT   82  167  175
+CONECT   83   84  169
+CONECT   84   83
+CONECT   85   86  171
+CONECT   86   85
+CONECT   87   88  177
+CONECT   88   87
+CONECT   89   33   34   91   90
+CONECT   90   89
+CONECT   91   35   89   92   93
+CONECT   92   91
+CONECT   93   37   91   94   95
+CONECT   94   93
+CONECT   95   41   93   96   97
+CONECT   96   95
+CONECT   97   34   95   98   99
+CONECT   98   97
+CONECT   99   39   97  100  101
+CONECT  100   99
+CONECT  101   99
+CONECT  102   41   42  104  103
+CONECT  103  102
+CONECT  104   43  102  105  106
+CONECT  105  104
+CONECT  106   45  104  108  107
+CONECT  107  106
+CONECT  108   49  106  109  110
+CONECT  109  108
+CONECT  110   42  108  112  111
+CONECT  111  110
+CONECT  112   47  110  113  114
+CONECT  113  112
+CONECT  114  112
+CONECT  115   49   50  116  117
+CONECT  116  115
+CONECT  117   51  115  119  118
+CONECT  118  117
+CONECT  119   53  117  120  121
+CONECT  120  119
+CONECT  121   57  119  122  123
+CONECT  122  121
+CONECT  123   50  121  124  125
+CONECT  124  123
+CONECT  125   55  123  126  127
+CONECT  126  125
+CONECT  127  125
+CONECT  128   57   58  129  130
+CONECT  129  128
+CONECT  130   59  128  131  132
+CONECT  131  130
+CONECT  132   61  130  134  133
+CONECT  133  132
+CONECT  134   65  132  135  136
+CONECT  135  134
+CONECT  136   58  134  138  137
+CONECT  137  136
+CONECT  138   63  136  139  140
+CONECT  139  138
+CONECT  140  138
+CONECT  141   65   66  142  143
+CONECT  142  141
+CONECT  143   67  141  144  145
+CONECT  144  143
+CONECT  145   69  143  147  146
+CONECT  146  145
+CONECT  147   73  145  148  149
+CONECT  148  147
+CONECT  149   66  147  150  151
+CONECT  150  149
+CONECT  151   71  149  152  153
+CONECT  152  151
+CONECT  153  151
+CONECT  154   73   74  155  156
+CONECT  155  154
+CONECT  156   75  154  158  157
+CONECT  157  156
+CONECT  158   77  156  159  160
+CONECT  159  158
+CONECT  160   81  158  161  162
+CONECT  161  160
+CONECT  162   74  160  163  164
+CONECT  163  162
+CONECT  164   79  162  165  166
+CONECT  165  164
+CONECT  166  164
+CONECT  167   81   82  168  169
+CONECT  168  167
+CONECT  169   83  167  170  171
+CONECT  170  169
+CONECT  171   85  169  172  173
+CONECT  172  171
+CONECT  173   33  171  174  175
+CONECT  174  173
+CONECT  175   82  173  176  177
+CONECT  176  175
+CONECT  177   87  175  178  179
+CONECT  178  177
+CONECT  179  177

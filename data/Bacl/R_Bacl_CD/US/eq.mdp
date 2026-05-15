@@ -1,0 +1,47 @@
+define =                               ; 位置限制
+integrator = md                        ; 蛙跳积分方法
+dt         = 0.002                     ; 2fs
+nsteps     = 500000                    ; 0.002 * 250000 = 500 ps
+comm-grps  = system                    ; 需要移除质心运动的组, 默认为整个系统
+energygrps =                           ; 将对应原子组的短程和非键势能写入能量文件 (GPU不支持）
+refcoord-scaling = com
+;
+nstxout = 0                            ; 设置输出频率为 0 避免保存很大的.trr 文件
+nstvout = 0
+nstfout = 0
+nstlog  = 500                          ; 每1.0 ps 更新一次 log 文件
+nstenergy = 500                        ; 每1.0 ps 保存一次能量
+nstxout-compressed = 500               ; 每1.0 ps 保存一次压缩坐标
+compressed-x-grps  = system            ; 保存整个体系的压缩坐标
+;
+annealing = periodic                   ; 退火类型
+annealing_npoints = 4                  ; 每个温度组退火参考/控制点数目的列表
+annealing_time = 0 100 200 300 ;ps
+annealing_temp = 50 360 360 300
+;
+pbc = xyz                              ; 3-D PBC
+cutoff-scheme = Verlet                 ; 带缓冲的邻区搜索
+coulombtype   = PME                    ; 长程静电相互作用的处理方法
+rcoulomb      = 1.2                    ; 短程静电相互作用的截断值
+vdwtype       = cut-off                ; 范德华力在1.2 nm（rvdw）处被截断
+rvdw          = 1.2                    ; 短程范德华的截断值
+DispCorr      = EnerPres               ; 对 vdw 截断进行校正
+;                                      ; 温度耦合
+Tcoupl  = V-rescale                    ; 修正 Berendsen 热浴 （类似于Berendsen算法）
+tau_t   = 0.2                          ; 时间常数 （ps）
+tc_grps = system                       ; 耦合系统
+ref_t   = 300                          ; 参考温度（K）
+;                                      ; 压力耦合
+Pcoupl     = Berendsen                 ; NPT 中使用的压力耦合方法
+pcoupltype = isotropic                 ; 均匀缩放盒向量
+tau_p = 2.0                            ; 时间常数（ps）
+ref_p = 1.01325                        ; 参考压力（bar）
+compressibility = 4.5e-5               ; 水的等温压缩系数（bar^-1）
+;
+gen_vel  = no                          ; 不随机产生速度
+gen_temp = 50                          ; Maxwell分布对应的温度
+gen_seed = -1                          ; 随机种子数
+;
+freezegrps  =                          ; 要冻结的组 (即, 它们的 X, Y 和/或 Z 位置不会更新）
+freezedim   =                          ; 应冻结的维度, 为每个组的 X, Y 和 Z 方向指定 Y 或 N
+constraints = hbonds                   ; 键约束：将涉及氢原子的键转换为约束

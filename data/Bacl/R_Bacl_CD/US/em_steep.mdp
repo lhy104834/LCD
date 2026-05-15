@@ -1,0 +1,19 @@
+define =                             ; 位置限制
+integrator = steep                   ; 算法 (steep = steepest descent minimization, 最抖下降）
+nsteps = 50000                       ; 最小化进行的最大步数
+emtol  = 100.0                       ; 当最大力小于 100.0 kJ/mol/nm 时停止
+emstep = 0.01                        ; 最小化步长
+;
+nstxout   = 100                      ; 每1.0 ps 保存一次坐标
+nstlog    = 100                      ; 每1.0 ps 更新一次 log 文件
+nstenergy = 100                      ; 每1.0 ps 保存一次能量
+;
+pbc = xyz                            ; 三个维度上使用周期性边界条件
+cutoff-scheme            = Verlet    ; 带缓冲的邻区搜索
+coulombtype              = PME       ; 长程静电相互作用的处理方法
+rcoulomb                 = 1.2       ; 短程静电相互作用的截断值
+vdwtype                  = Cut-off   ; 范德华力在1.2 nm（rvdw）处被截断
+rvdw                     = 1.2       ; 短程范德华的截断值
+DispCorr                 = EnerPres  ; 对 vdw 截断进行校正
+;
+constraints              = none      ; 不会将键转换成约束

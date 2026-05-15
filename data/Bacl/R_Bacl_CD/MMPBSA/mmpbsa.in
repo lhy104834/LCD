@@ -1,0 +1,23 @@
+
+&general
+sys_name="Prot-Lig-CHARMM",
+startframe=1, #始末帧数
+endframe=999999,
+# In gmx_MMPBSA v1.5.0 we have added a new PB radii set named charmm_radii. 
+# This radii set should be used only with systems prepared with CHARMM force fields. 
+# Uncomment the line below to use charmm_radii set
+PBRadii=4,
+/
+&pb
+# radiopt=0 is recommended which means using radii from the prmtop file for both the PB calculation and for the NP
+# calculation
+istrng=0.15, fillratio=4.0, radiopt=0, inp=2,
+
+/
+&nmode
+nminterval=1,        # 启用熵计算（-TΔS）
+maxcyc=10000,     # 最大迭代次数（建议 ≥5000）
+drms=0.001,
+nmstartframe=1,      # 熵起始帧
+nmendframe=2501,      # 熵结束帧（限制帧数以节省时间）
+/

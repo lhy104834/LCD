@@ -1,0 +1,29 @@
+; Include forcefield parameters
+#include "amber99sb-ildn.ff/forcefield.itp"
+
+[ atomtypes ]
+; name   at.num      mass       charge   ptype     sigma (nm)    epsilon (kJ/mol)
+ca           6    12.010736    0.000000    A      3.399670E-01    3.598240E-01
+ha           1     1.007941    0.000000    A      2.599642E-01    6.276000E-02
+os           8    15.999405    0.000000    A      3.000012E-01    7.112800E-01
+c3           6    12.010736    0.000000    A      3.399670E-01    4.577296E-01
+h1           1     1.007941    0.000000    A      2.471353E-01    6.568880E-02
+n3           7    14.006703    0.000000    A      3.249999E-01    7.112800E-01
+hn           1     1.007941    0.000000    A      1.069078E-01    6.568880E-02
+hc           1     1.007941    0.000000    A      2.649533E-01    6.568880E-02
+oh           8    15.999405    0.000000    A      3.066473E-01    8.803136E-01
+ho           1     1.007941    0.000000    A      0.000000E+00    0.000000E+00
+h2           1     1.007941    0.000000    A      2.293173E-01    6.568880E-02
+
+#include "S-Prop.itp"
+#include "L-beta-CD.itp"
+#include "amber99sb-ildn.ff/spc.itp"
+
+[ system ]
+bCD1-PM @ 7000 WATER
+
+[ molecules ]
+; Molecule           nmols
+S-Prop                 1
+L-beta-CD              1
+SOL                   7000
